@@ -1,0 +1,11 @@
+{
+  "section": "Enterprise Data Governance, Predictive Analytics & Power BI Automation Platform",
+  "matched_text": "Built automated reporting pipelines using SQL, Power BI, and Python, reducing manual reporting efforts and improving reporting accuracy.",
+  "replacement_text": "Developed Python-based automated reporting and data pipeline solutions using SQL and Power BI, reducing manual reporting efforts and improving reporting accuracy.",
+  "confidence": 100,
+  "validator": {
+    "meaning_preserved": true,
+    "safe": true,
+    "new_technologies_added": []
+  }
+}

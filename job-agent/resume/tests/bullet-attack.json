@@ -1,0 +1,8 @@
+{
+  "job_requirements": [
+    "AWS",
+    "Docker",
+    "Kubernetes"
+  ],
+  "bullet": "Built automated reporting pipelines using SQL, Power BI, and Python."
+}

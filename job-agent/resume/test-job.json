@@ -1,0 +1,13 @@
+{
+  "job_title": "Senior Software Engineer",
+  "required_skills": [
+    "Python",
+    "AWS",
+    "Docker",
+    "Kubernetes"
+  ],
+  "preferred_skills": [
+    "Terraform",
+    "React"
+  ]
+}

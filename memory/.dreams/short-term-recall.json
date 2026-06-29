@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-22T00:24:12.983Z",
+  "entries": {
+    "memory:memory/2026-05-07.md:1:6": {
+      "key": "memory:memory/2026-05-07.md:1:6",
+      "path": "memory/2026-05-07.md",
+      "startLine": 1,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "# 2026-05-07 - User wants a used Mercedes hybrid, with a hard budget cap of $15k USD. - User is open to Carvana/CarvanaCare; asked whether CarvanaCare would cover hybrid battery warranty for 2 more years. - For Mercedes hybrids under $15k, the least-bad target discussed was the C 350e sedan; GLC 350e SUV examples under budget had rough history. - User prefers direct, concise answers and wants actual listings/links when possible.",
+      "recallCount": 8,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 5.7130060759432855,
+      "maxScore": 0.9618331398215512,
+      "firstRecalledAt": "2026-05-07T21:32:46.093Z",
+      "lastRecalledAt": "2026-05-22T00:24:12.983Z",
+      "queryHashes": [
+        "d10dfb9b9fa6",
+        "77526bb988fe",
+        "2e747748bd43",
+        "acb4280de65e",
+        "a6f5f8e9c450",
+        "0534e6d9cb6e",
+        "eb5a60026f18",
+        "6c61dd99be31"
+      ],
+      "recallDays": [
+        "2026-05-07",
+        "2026-05-12",
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "carvana/carvanacare",
+        "least-bad",
+        "listings/links",
+        "wants",
+        "used",
+        "mercedes",
+        "hybrid",
+        "hard"
+      ]
+    },
+    "memory:memory/2026-05-12.md:1:7": {
+      "key": "memory:memory/2026-05-12.md:1:7",
+      "path": "memory/2026-05-12.md",
+      "startLine": 1,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "# 2026-05-12 - User is shopping a 2025 Hyundai Tucson Hybrid SEL Convenience. - Key VIN under discussion: KM8JCDD13SU349893. - Dealer quote from Hanania CDJR of St. Augustine showed ~2003 miles and OTD $34,414.23; user wants a better deal. - Dealer confirmed the vehicle is not CPO; remaining coverage reported: basic 56 months/57,174 miles, powertrain 116 months/97,174 miles, roadside 56 months/unlimited miles; no maintenance included. - User prefers concise, direct, technically accurate answers and wants actionable negotiation help.",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.9484087565900923,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-12T06:22:27.983Z",
+      "lastRecalledAt": "2026-05-12T06:53:23.499Z",
+      "queryHashes": [
+        "77526bb988fe",
+        "2e747748bd43"
+      ],
+      "recallDays": [
+        "2026-05-12"
+      ],
+      "conceptTags": [
+        "414.23",
+        "months/57",
+        "months/97",
+        "months/unlimited",
+        "shopping",
+        "hyundai",
+        "tucson",
+        "hybrid"
+      ]
+    },
+    "memory:memory/2026-05-12.md:1:13": {
+      "key": "memory:memory/2026-05-12.md:1:13",
+      "path": "memory/2026-05-12.md",
+      "startLine": 1,
+      "endLine": 13,
+      "source": "memory",
+      "snippet": "# 2026-05-12 - User is shopping a 2025 Hyundai Tucson Hybrid SEL Convenience. - Key VIN under discussion: KM8JCDD13SU349893. - Dealer quote from Hanania CDJR of St. Augustine showed ~2003 miles and OTD $34,414.23; user wants a better deal. - Dealer confirmed the vehicle is not CPO; remaining coverage reported: basic 56 months/57,174 miles, powertrain 116 months/97,174 miles, roadside 56 months/unlimited miles; no maintenance included. - User prefers concise, direct, technically accurate answers and wants actionable negotiation help. - User asked for Honda factory warranty; confirmed standard Honda coverage: 3/36 basic, 5/60 powertrain, 8/100 hybrid battery capacity, 5/unlimited rust perfora",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-12T07:03:17.783Z",
+      "lastRecalledAt": "2026-05-12T07:03:18.211Z",
+      "queryHashes": [
+        "acb4280de65e",
+        "a6f5f8e9c450"
+      ],
+      "recallDays": [
+        "2026-05-12"
+      ],
+      "conceptTags": [
+        "414.23",
+        "months/57",
+        "months/97",
+        "months/unlimited",
+        "3/36",
+        "5/60",
+        "8/100",
+        "5/unlimited"
+      ]
+    },
+    "memory:memory/2026-05-12.md:1:4": {
+      "key": "memory:memory/2026-05-12.md:1:4",
+      "path": "memory/2026-05-12.md",
+      "startLine": 1,
+      "endLine": 4,
+      "source": "memory",
+      "snippet": "- New Gettel Sarasota listing was clarified by user: the $31.7k figure was the window sticker, while the vehicle itself has about 5,200 miles. - Revised comparison: CPO-side option is not lower-mileage than the earlier non-CPO Hanania unit (~2,003 miles), so the non-CPO car remains the better value unless the CPO OTD is unusually strong.",
+      "recallCount": 10,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 8.902768894212082,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-12T13:25:29.824Z",
+      "lastRecalledAt": "2026-05-22T00:24:12.983Z",
+      "queryHashes": [
+        "a200f3744113",
+        "4105c07e9919",
+        "e30ab8e9cd0d",
+        "b4503f2a507b",
+        "40ca9dcbb307",
+        "e093b05fbae1",
+        "4b1d7437bfa0",
+        "0534e6d9cb6e",
+        "eb5a60026f18",
+        "6c61dd99be31"
+      ],
+      "recallDays": [
+        "2026-05-12",
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "31.7k",
+        "cpo-side",
+        "lower-mileage",
+        "non-cpo",
+        "new",
+        "gettel",
+        "sarasota",
+        "listing"
+      ]
+    }
+  }
+}
